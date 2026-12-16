@@ -84,9 +84,7 @@ will list stable GitHub releases when they become available.
 **Development preview.** VM boot and runtime checks cover the included
 components; they do not establish performance or compatibility on Surface
 hardware. Surface touchscreen, accelerometer, Bluetooth pairing and individual
-controller models still require physical testing.
-See [status](docs/STATUS.md),
-[roadmap](docs/ROADMAP.md) and [test results](docs/VM_TEST_REPORT.md).
+controller usage have been tested on surface go gen 1 and function properly.
 
 Original project code is MIT licensed. Dependencies retain their own licenses;
 see [third-party notices](THIRD_PARTY_NOTICES.md).
